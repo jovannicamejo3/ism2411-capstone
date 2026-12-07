@@ -3,8 +3,8 @@
 # Date:   December 2026
 #
 # BUSINESS QUESTIONS 
-# 1. In what businesses do defaults happen the most, and in which businesses will banks ultimately suffer financial losses on their lending? 
-# 2. How well does a borrowers credit score indicate if they will default, and at what point should the lender have to stop approving them? 
+# 1. In what businesses do defaults happen the most, and in which businesses does the bank ultimately suffer financial losses on its lending? 
+# 2. How well does a borrower's credit score indicate if they will default, and at what point should the lender stop approving them? 
 # 3. Are the increased risks of higher interest rates offset by the additional income from those higher interest rate loans, or will lenders end up losing money on high-interest rate loans? 
 # 4. What is the most profitable area of Florida as measured by profit per dollar loaned?
 

@@ -1,6 +1,8 @@
 # ISM2411 Capstone — A Study of Small Business Loans
 [![Capstone Video](https://img.youtube.com/vi/2DtsaWgFseI/0.jpg)](https://www.youtube.com/watch?v=2DtsaWgFseI)
 
+https://www.youtube.com/watch?v=2DtsaWgFseI
+
 I analyzed data for 5,000 small business loans from a Florida community bank to determine which types of loans are most likely to be repaid and which types are most likely to default. The entire report can be found in "Capstone Report - Jovanni Camejo.pdf".
 
 ## Running the program 
